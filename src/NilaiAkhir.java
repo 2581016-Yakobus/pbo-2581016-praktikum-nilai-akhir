@@ -49,6 +49,25 @@ public class NilaiAkhir {
          * operandnya, bukan angka yang tampak. Dengan double, 85 * 0.30 tetap 25.5.
          */
 
+        // Pembulatan ditulis eksplisit dengan casting (int)
+        int dibulatkan = (int) (akhir + 0.5);
+        double selisih = akhir - dibulatkan;
+
+        // Status kelulusan sebagai boolean, tanpa if
+        boolean lulus = akhir >= 60;
+
+        System.out.println();
+        System.out.println("===== NILAI AKHIR =====");
+        System.out.println("Praktikum : " + praktikum + "  (30%)");
+        System.out.println("Tugas     : " + tugas + "  (20%)");
+        System.out.println("MID       : " + mid + "  (20%)");
+        System.out.println("Final     : " + finalNilai + "  (30%)");
+        System.out.println();
+        System.out.println("Nilai akhir  : " + akhir);
+        System.out.println("Dibulatkan   : " + dibulatkan);
+        System.out.println("Selisih      : " + selisih);
+        System.out.println("Lulus (>=60) : " + lulus);
+
         input.close();
     }
 }
